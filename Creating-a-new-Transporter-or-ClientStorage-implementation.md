@@ -26,7 +26,7 @@ There are only a few methods and properties that you need to implement:
 * **_prepareInitialFetch(...args)**
 * **_initialFetch(options)**
 
-The prepare methods are there to create the initial requestOptions that are then modified through the "send", middleware. After the middleware have modified the requestOptions the corresponding send/fetch method is called with this requestOptions.
+The prepare methods are there to create the initial requestOptions that are then modified through the "send" middleware. After the middleware have modified the requestOptions the corresponding send/fetch method is called with this requestOptions.
 
 To get a better idea of what these methods do, here are a more detailed descriptions:
 
