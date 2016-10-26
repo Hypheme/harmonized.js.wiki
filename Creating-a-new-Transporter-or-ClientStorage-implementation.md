@@ -1,6 +1,6 @@
 The transfer of data to remote backends and/or local databases in harmonized.js is based on "Transporters". A transporter is the link between the item stores and the outside world. The transporter-system of *harmonized* was created with extendability in mind. This way it is possible to create your own transporters for technology we don't already cover (for example you could build an Electron app that uses some local database that you want to work with *harmonized*). 
 
-So, how do transporters are build in *harmonized*?
+So, how are transporters build in *harmonized*?
 
 ## The architecture of transporters
 
