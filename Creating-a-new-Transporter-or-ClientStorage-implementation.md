@@ -40,7 +40,7 @@ The *PushQueueItem* has only two important properties:
 
 According to the **action** you need to create the correct options for the **_send()** method. To make this more clear here is an example for a HTTP transporter: Is the action "create", you use the HTTP method `POST`. On "update" you use `PUT` and for "delete" you use `DELETE`.
 
-The **payload** should wander in the body/payload section of your requestOptions. But you could also modify the payload if you need to (IMPORTANT: make sure you create a deep clone of the payload, otherwise this could lead to some undesired side effects).
+The **payload** should wander in the body/payload section of your requestOptions. But you could also modify the payload if you need to (IMPORTANT: if you change the payload, make sure you create a deep clone of it payload first, otherwise this could lead to some undesired side effects).
 
 #### _send(requestOptions: Object): Promise
 
