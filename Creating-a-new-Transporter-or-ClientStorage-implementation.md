@@ -11,7 +11,7 @@ So, how do transporters are build in *harmonized*?
 
 You can omit one or even both by using the **EmptyTransporter** (name not final) instead of a real implementation.
 
-**Transporters** and **ClientStorages** are really similar. They even share the *BaseTransporter* that takes care of the API that the store uses and the queue system to handle outstanding requests to the respective endpoints (local database or server). The only real difference from an API standpoint that **ClientStorages** have a **remove()** method to mark an item as removed until the item is deleted from the **Transporter**.
+**Transporters** and **ClientStorages** are really similar. They even share the *BaseTransporter*, that takes care of the API that the store uses and the queue system to handle outstanding requests to the respective endpoints (local database or server). The only real difference from an API standpoint is that **ClientStorages** have a **remove()** method to mark an item as removed until the item is deleted from the **Transporter**.
 
 ### The API to implement in a new Transporter
 
