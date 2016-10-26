@@ -96,8 +96,8 @@ class IndexedDbClientStorage extends ClientStorage {
   // ...
 }
 
-IndexedDbClientStorage.middleware = [...ClientStorage.middleware];
+IndexedDbClientStorage.middleware = ClientStorage.middleware.splice();
 ```
 
-We heavily suggest to clone the middleware! Otherwise your transporter would just share the middleware with its superclass. This can cause undesired side effects (like using middleware from other transporters that don't work together). But in some cases it could be desured to share your middleware with the superclass. For example when you want to create a more sophisticated HTTP transporter that extends the `HttpTransporter` and you have the same interface for the input and output of the middleware. In this case you don't need to do anything, after extending it will automatically share the middleware with its superclass!
+We heavily suggest to clone the middleware! Otherwise your transporter would just share the middleware with its superclass. This can cause undesired side effects (like using middleware from other transporters that don't work together). But in some cases it could be desired to share your middleware with the superclass. For example when you want to create a more sophisticated HTTP transporter that extends the `HttpTransporter` and you have the same interface for the input and output of the middleware. In this case you don't need to do anything, after extending it will automatically share the middleware with its superclass!
 
