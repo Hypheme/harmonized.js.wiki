@@ -28,7 +28,7 @@ There are only a few methods and properties that you need to implement:
 
 The prepare methods are there to create the initial requestOptions that are then modified through the "send" middleware. After the middleware have modified the requestOptions the corresponding send/fetch method is called with this requestOptions.
 
-To get a better idea of what these methods do, here are a more detailed descriptions:
+To get a better idea of what these methods do, here are more detailed descriptions:
 
 #### _prepareSend(queueItem: PushQueueItem): Object
 
